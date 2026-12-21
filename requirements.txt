@@ -8,3 +8,4 @@ minisom
 kmedoids
 kneed
 matplotlib
+mlxtend

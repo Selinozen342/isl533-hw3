@@ -11,8 +11,10 @@
 - `Soru2b.xlsx` – 35 kümeleme sonucunun indeks değerleri ve sıralamaları
 - `Soru2c.ipynb` – K-means k = 4 çözümünün küme merkezleri (standart, ortalama, medyan) ve küme büyüklükleri
 - `Soru2c.xlsx` – Küme merkezleri ve müşteri-küme eşleşmesi (Soru 3'te kullanılır)
+- `Soru3.ipynb` – Değerli ve Kaybedilen müşteriler (0. küme) için kategori seviyesinde Apriori, FP-Growth, Eclat ve çözüm zamanı karşılaştırması
+- `Soru3.xlsx` – Çözüm süreleri ve birliktelik kuralları
 
 ## Çalıştırma
 1. `pip install -r requirements.txt`
 2. `B2B_Transaction_Data.xlsx` dosyasını notebook'larla aynı klasöre koyun (veri repoya eklenmemiştir).
-3. Notebook'ları sırayla (Soru 1, Soru 2a, Soru 2b, Soru 2c, …) baştan sona çalıştırın.
+3. Notebook'ları sırayla (Soru 1, Soru 2a, Soru 2b, Soru 2c, Soru 3, …) baştan sona çalıştırın.
