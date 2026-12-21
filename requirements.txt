@@ -6,3 +6,5 @@ scikit-learn
 scikit-fuzzy
 minisom
 kmedoids
+kneed
+matplotlib

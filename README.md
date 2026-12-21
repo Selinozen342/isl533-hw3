@@ -7,8 +7,10 @@
 - `Soru1.xlsx` – Soru 1 sonuç tablosu (1.201 müşteri)
 - `Soru2a.ipynb` – Ön işleme (log dönüşümü, uç değer kontrolü, standardizasyon) ve K-means, Fuzzy c-means, SOM, K-medoids, AGNES ile k = 4…10 kümeleme (öklid uzaklığı)
 - `Soru2a.xlsx` – Standartlaştırılmış veri ve tüm küme etiketleri (Soru 2b'de kullanılır)
+- `Soru2b.ipynb` – Silhouette, Dunn, Tau indeksleri ve Elbow kriteri ile en iyi algoritma ve küme sayısının seçimi
+- `Soru2b.xlsx` – 35 kümeleme sonucunun indeks değerleri ve sıralamaları
 
 ## Çalıştırma
 1. `pip install -r requirements.txt`
 2. `B2B_Transaction_Data.xlsx` dosyasını notebook'larla aynı klasöre koyun (veri repoya eklenmemiştir).
-3. Notebook'ları sırayla (Soru 1, Soru 2a, …) baştan sona çalıştırın.
+3. Notebook'ları sırayla (Soru 1, Soru 2a, Soru 2b, …) baştan sona çalıştırın.
