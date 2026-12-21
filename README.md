@@ -14,6 +14,7 @@ results/     Notebook'ların ürettiği Excel çıktıları
 - `Soru2b.ipynb` – Silhouette, Dunn, Tau indeksleri ve Elbow kriteri ile en iyi algoritma ve küme sayısının seçimi
 - `Soru2c.ipynb` – K-means k = 4 çözümünün küme merkezleri (standart, ortalama, medyan) ve küme büyüklükleri
 - `Soru3a.ipynb` – Değerli ve Kaybedilen müşteriler (0. küme) için kategori seviyesinde Apriori, FP-Growth, Eclat ve çözüm zamanı karşılaştırması
+- `Soru4.ipynb` – Değerli ve Kaybedilen müşteriler için birliktelik kurallarına dayalı kategori ve ürün öneri sistemi
 
 ## results
 - `Soru1.xlsx` – Genişletilmiş RFM tablosu (1.201 müşteri)
@@ -21,8 +22,9 @@ results/     Notebook'ların ürettiği Excel çıktıları
 - `Soru2b.xlsx` – 35 kümeleme sonucunun indeks değerleri ve sıralamaları
 - `Soru2c.xlsx` – Küme merkezleri ve müşteri-küme eşleşmesi
 - `Soru3a.xlsx` – Çözüm süreleri ve birliktelik kuralları
+- `Soru4.xlsx` – 164 müşterinin her biri için kategori ve ürün önerileri
 
 ## Çalıştırma
 1. `pip install -r requirements.txt`
 2. `B2B_Transaction_Data.xlsx` dosyasını reponun ana klasörüne (notebooks ve results klasörlerinin yanına) koyun. Veri repoya eklenmemiştir.
-3. `notebooks` klasöründeki notebook'ları sırayla (Soru 1, Soru 2a, Soru 2b, Soru 2c, Soru 3a) baştan sona çalıştırın.
+3. `notebooks` klasöründeki notebook'ları sırayla (Soru 1, Soru 2a, Soru 2b, Soru 2c, Soru 3a, Soru 4) baştan sona çalıştırın.
