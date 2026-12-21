@@ -9,8 +9,10 @@
 - `Soru2a.xlsx` – Standartlaştırılmış veri ve tüm küme etiketleri (Soru 2b'de kullanılır)
 - `Soru2b.ipynb` – Silhouette, Dunn, Tau indeksleri ve Elbow kriteri ile en iyi algoritma ve küme sayısının seçimi
 - `Soru2b.xlsx` – 35 kümeleme sonucunun indeks değerleri ve sıralamaları
+- `Soru2c.ipynb` – K-means k = 4 çözümünün küme merkezleri (standart, ortalama, medyan) ve küme büyüklükleri
+- `Soru2c.xlsx` – Küme merkezleri ve müşteri-küme eşleşmesi (Soru 3'te kullanılır)
 
 ## Çalıştırma
 1. `pip install -r requirements.txt`
 2. `B2B_Transaction_Data.xlsx` dosyasını notebook'larla aynı klasöre koyun (veri repoya eklenmemiştir).
-3. Notebook'ları sırayla (Soru 1, Soru 2a, Soru 2b, …) baştan sona çalıştırın.
+3. Notebook'ları sırayla (Soru 1, Soru 2a, Soru 2b, Soru 2c, …) baştan sona çalıştırın.
