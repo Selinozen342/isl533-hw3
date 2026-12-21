@@ -4,6 +4,7 @@
 
 ## İçerik
 - `HW3_Soru1_RFM.ipynb` – Soru 1: genişletilmiş RFM nitelikleri (RECENCY, FREQUENCY, MONETARY, STD-DEV_INTERVAL, AVG_BASKET)
+- `soru1_genisletilmis_rfm.xlsx` – Soru 1 sonuç tablosu (1.201 müşteri)
 
 ## Çalıştırma
 1. `pip install -r requirements.txt`
