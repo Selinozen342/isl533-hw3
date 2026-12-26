@@ -13,7 +13,7 @@ results/     Notebook'ların ürettiği Excel çıktıları
 - `Soru2a.ipynb` – Ön işleme (log dönüşümü, uç değer kontrolü, standardizasyon) ve K-means, Fuzzy c-means, SOM, K-medoids, AGNES ile k = 4…10 kümeleme (öklid uzaklığı)
 - `Soru2b.ipynb` – Silhouette, Dunn, Tau indeksleri ve Elbow kriteri ile en iyi algoritma ve küme sayısının seçimi
 - `Soru2c.ipynb` – K-means k = 4 çözümünün küme merkezleri (standart, ortalama, medyan) ve küme büyüklükleri
-- `Soru3.ipynb` – Değerli ve Kaybedilen müşteriler (0. küme) için kategori seviyesinde Apriori, FP-Growth, Eclat ve çözüm zamanı karşılaştırması
+- `Soru3.ipynb` – Değerli ve Kaybedilen müşteriler (3. küme) için kategori seviyesinde Apriori, FP-Growth, Eclat ve çözüm zamanı karşılaştırması
 - `Soru4.ipynb` – Değerli ve Kaybedilen müşteriler için birliktelik kurallarına dayalı kategori ve ürün öneri sistemi
 
 ## results
